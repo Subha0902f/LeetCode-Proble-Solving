@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0092-reverse-linked-list-ii) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0023-merge-k-sorted-lists) |
 ## Matrix
 |  |
 | ------- |
@@ -192,4 +194,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0509-fibonacci-number) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Subha0902f/LeetCode-Proble-Solving/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
